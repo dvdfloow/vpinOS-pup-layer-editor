@@ -73,7 +73,7 @@ The recommended way to start the application is through:
 
 **VPinOS → Tools → PuP Layer Editor**
 
-For manual запуск or troubleshooting, run:
+For manual start or troubleshooting, run:
 
 ```bash
 python3 /home/vpinos/tools/pup_layer_editor.py
