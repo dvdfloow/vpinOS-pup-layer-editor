@@ -2,7 +2,7 @@
 
 A lightweight graphical editor for positioning and resizing PinUP Player (PuP) Pack layers by editing a `screens.pup` file.
 
-Designed for **VPinOS/Linux**. The application uses Python 3 and Tkinter. FFmpeg is recommended for displaying video backgrounds in the preview.
+Designed for **VPinOS/Linux**. The application uses Python 3 and Tkinter. FFmpeg is used for displaying video backgrounds in the preview.
 
 ## Features
 
@@ -27,7 +27,9 @@ Designed for **VPinOS/Linux**. The application uses Python 3 and Tkinter. FFmpeg
 - FFmpeg for video previews and image scaling.
 - Pillow is an optional fallback for image previews.
 
-On Debian-based systems:
+**VPinOS:** Required dependencies are checked and installed automatically by the installer.
+
+**Manual installation on Debian-based systems:**
 
 ```bash
 sudo apt update
@@ -42,24 +44,36 @@ sudo apt install python3-pil
 
 ## Installation on VPinOS
 
-The downloaded source file may be named `pup_layer_editor_english.py` to distinguish it from older versions. **On the VPinOS system, install it using the original application filename** so the existing Tools menu entry and launcher continue to work:
+Open an SSH terminal on your VPinOS system and run:
 
 ```bash
-mkdir -p /home/vpinos/tools
-cp pup_layer_editor_english.py /home/vpinos/tools/pup_layer_editor.py
-chmod +x /home/vpinos/tools/pup_layer_editor.py
-python3 -m py_compile /home/vpinos/tools/pup_layer_editor.py
+bash <(curl -fsSL https://raw.githubusercontent.com/dvdfloow/vpinOS-pup-layer-editor/main/install.sh)
 ```
 
-The existing launcher should continue to point to:
+The installer automatically:
 
-```text
-/home/vpinos/tools/pup_layer_editor.py
-```
+- Downloads the application from GitHub.
+- Installs it in `/home/vpinos/tools/`.
+- Checks the Python syntax.
+- Checks and installs required dependencies.
+- Creates the launcher script.
+- Adds the application to the existing **VPinOS → Tools** menu.
 
-There is no need to add the word `english` to the installed program name or change the VPinOS menu entry.
+After installation, start the editor from:
+
+**VPinOS → Tools → PuP Layer Editor**
+
+### Updating
+
+To install the latest version, simply run the installation command again.
 
 ## Run
+
+The recommended way to start the application is through:
+
+**VPinOS → Tools → PuP Layer Editor**
+
+For manual запуск or troubleshooting, run:
 
 ```bash
 python3 /home/vpinos/tools/pup_layer_editor.py
@@ -107,9 +121,6 @@ Keep a separate copy of your PuP pack before making significant changes. The edi
 
 ## Development
 
-This project was developed with AI assistance
-from Anthropic Claude and OpenAI ChatGPT.
+This project was developed with AI assistance from Anthropic Claude and OpenAI ChatGPT.
 
-The project concept, feature requirements, testing,
-feedback and development direction were provided by
-the project creator.
+The project concept, feature requirements, testing, feedback and development direction were provided by the project creator.
