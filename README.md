@@ -105,6 +105,11 @@ Keep a separate copy of your PuP pack before making significant changes. The edi
 - The preview background is a visual reference for positioning layers.
 - PuP modes such as `off`, `show`, `ForceBack`, `ForcePop`, `ForcePopBack`, `ForceOn`, and `MusicOnly` are preserved.
 
-## License
+## Development
 
-Add your preferred license and copyright information before publishing or distributing the project.
+This project was developed with AI assistance
+from Anthropic Claude and OpenAI ChatGPT.
+
+The project concept, feature requirements, testing,
+feedback and development direction were provided by
+the project creator.
